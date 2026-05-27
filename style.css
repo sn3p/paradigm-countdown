@@ -147,8 +147,8 @@ h1 {
   }
 
   .content {
-    align-self: end;
-    padding-bottom: min(8vh, 52px);
+    align-self: center;
+    padding-bottom: 0;
   }
 }
 
